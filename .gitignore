@@ -1,0 +1,12 @@
+# Dependency folders
+node_modules/
+
+# System & Hidden folders (The source of your warnings)
+.gemini/
+.vscode/
+
+# Secret files
+.env
+
+# Optional: ignore local data
+data/*.json

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B2B Supermarket Platform - Login</title>
+    <meta name="description" content="Central Hub for Supermarkets, Stores, and Suppliers.">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <!-- Login Form -->
+    <div class="auth-card" id="login-card">
+        <div class="auth-header">
+            <h1>Welcome Back</h1>
+            <p>Access your dashboard and manage your store</p>
+        </div>
+        
+        <div class="discount-banner">
+            ✨ Log in now to claim your automatic 5% platform discount! ✨
+        </div>
+
+        <form id="login-form">
+            <div class="form-group">
+                <label for="login-username">Username</label>
+                <input type="text" id="login-username" required placeholder="Enter your username">
+            </div>
+            <div class="form-group">
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" required placeholder="Enter your password">
+            </div>
+            <button type="submit" class="btn-primary">Sign In</button>
+        </form>
+
+        <div class="switch-auth">
+            Don't have an account? <a href="#" id="show-signup">Register here</a>
+        </div>
+    </div>
+
+    <!-- Signup Form -->
+    <div class="auth-card hidden" id="signup-card">
+        <div class="auth-header">
+            <h1>Create Account</h1>
+            <p>Join our B2B network today</p>
+        </div>
+        
+        <div class="discount-banner">
+            ✨ Sign up to get an instant 5% discount on all transactions! ✨
+        </div>
+
+        <form id="signup-form">
+            <div class="form-group">
+                <label for="signup-name">Business Name</label>
+                <input type="text" id="signup-name" required placeholder="e.g. FreshMart Inc.">
+            </div>
+            <div class="form-group">
+                <label for="signup-type">Account Type</label>
+                <select id="signup-type">
+                    <option value="shop">Supermarket / Shop</option>
+                    <option value="supplier">Supplier / Company</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="signup-username">Username</label>
+                <input type="text" id="signup-username" required placeholder="Choose a username">
+            </div>
+            <div class="form-group">
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" required placeholder="Create a password">
+            </div>
+            <button type="submit" class="btn-primary">Create Account</button>
+        </form>
+
+        <div class="switch-auth">
+            Already have an account? <a href="#" id="show-login">Sign in</a>
+        </div>
+    </div>
+</div>
+
+<script src="scripts/auth.js"></script>
+</body>
+</html>
